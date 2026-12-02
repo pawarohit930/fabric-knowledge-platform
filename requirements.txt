@@ -1,0 +1,6 @@
+streamlit
+deltalake
+pandas
+pyarrow
+numpy
+openai

@@ -1,0 +1,13 @@
+services:
+  kp-app:
+    build: .
+    container_name: kp-app
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "127.0.0.1:8501:8501"     # only Caddy on the same machine can reach it
+    volumes:
+      - kp-state:/data
+    mem_limit: 700m
+volumes:
+  kp-state:
